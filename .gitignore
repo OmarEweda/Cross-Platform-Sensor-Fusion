@@ -1,0 +1,29 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Executables
+*.exe
+*.out
+unit_tests
+embedded_service
+
+# Build directories
+build*/
+out/
+bin/
+
+# IDEs
+.vscode/
+.idea/
